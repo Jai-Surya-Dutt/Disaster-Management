@@ -477,7 +477,6 @@ function TrustCircle({ score }) {
 }
 
 
-
 const RSS_FEEDS = [
   { url: "https://feeds.feedburner.com/ndtvnews-india-news", source: "NDTV" },
   { url: "https://timesofindia.indiatimes.com/rssfeedstopstories.cms", source: "Times of India" },
